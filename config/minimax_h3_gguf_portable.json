@@ -1,0 +1,7 @@
+{
+  "package": "minimax-h3-gguf-portable-mod",
+  "target": "MiniMax-H3-GGUF",
+  "version": "v3.6.2",
+  "arch": "x86_64",
+  "salt": "8bf8f5"
+}
